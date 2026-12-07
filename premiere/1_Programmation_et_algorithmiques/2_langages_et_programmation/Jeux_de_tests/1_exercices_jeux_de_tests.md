@@ -109,29 +109,29 @@ def est_palindrome(chaine):
 
 > [!INFO]   
 > __Question 1__   
-> Le binôme A code la fonction `factorielle(x)`
-> Le binôme B code la fonction `mini_jeu(terrain)`
-> Les informations concernant chaque fonction sont défini dans la section suivante.  
+> Le binôme A code la fonction `factorielle(x)`  
+> Le binôme B code la fonction `mini_jeu(terrain, mouvement)`  
+> Les informations concernant chaque fonction sont défini dans la section suivante.     
 
 > [!TIP]   
-> Pour rappel, la fonction `factorielle(x)` (en math noté `x!`), est une fonction qui renvois le produit des entiers naturels supérieur à 0 jusqu'à n inclus. Par exemple, `factorielle(4)` effectue le calcul `4*3*2*1` ce qui donne `24`.  La fonction factorielle n'admet pas de `x` négatif.
+> Pour rappel, la fonction `factorielle(x)` (en math noté `x!`), est une fonction qui renvois le produit des entiers naturels supérieur à 0 jusqu'à n inclus. Par exemple, `factorielle(4)` effectue le calcul `4*3*2*1` ce qui donne `24`.  La fonction factorielle n'admet pas de `x` négatif.  
 
 > [!TIP]   
-> La fonction `mini_jeu(terrain, mouvement)` est une fonction qui prend en paramètre :
-> - `terrain` une chaine de caractère constitué uniquement de 5 caractères `_` et également d'un seul caractère `1`. Ce qui nous donne une chaine de caractère de longueur 6 dans tout les cas.  
-> - `mouvement` est une chaine de caractère de longueur 1 qui peut valoir soit `G` ou `D`.
-> Si mouvement est égal à `G` alors, on déplace le caractère `1` à gauche dans la chaine `terrain`.
-> Si mouvemnt est égal à `D` alors, on le déplace à droite. 
-> Attention ! Si on souhaite déplacer le `1` en dehors du `terrain`(par exemple à gauche alors qu'il se trouve à l'indice 0) le `1` reste à la même place.  
+> La fonction `mini_jeu(terrain, mouvement)` est une fonction qui prend en paramètre :  
+> - `terrain` une chaine de caractère constitué uniquement de 5 caractères `_` et également d'un seul caractère `1`. Ce qui nous donne une chaine de caractère de longueur 6 dans tout les cas.   
+> - `mouvement` est une chaine de caractère de longueur 1 qui peut valoir soit `G` ou `D`.  
+> Si mouvement est égal à `G` alors, on déplace le caractère `1` à gauche dans la chaine `terrain`.  
+> Si mouvemnt est égal à `D` alors, on le déplace à droite.  
+> Attention ! Si on souhaite déplacer le `1` en dehors du `terrain`(par exemple à gauche alors qu'il se trouve à l'indice 0) le `1` reste à la même place.   
 
 > [!TIP]  
-> Voici des exemples de renvoi pour la fonction `mini_jeu` :
-> `mini_jeu("____1_", "D")` renvoi `"_____1"`  
-> `mini_jeu("____1_", "G")` renvoi `"___1__"`   
-> `mini_jeu("1_____", "G")` renvoi `"1_____"`    
+> Voici des exemples de renvoi pour la fonction `mini_jeu` :  
+> `mini_jeu("____1_", "D")` renvoi `"_____1"`    
+> `mini_jeu("____1_", "G")` renvoi `"___1__"`     
+> `mini_jeu("1_____", "G")` renvoi `"1_____"`     
 
 
 > [!INFO]    
-> __Question 2__  
-> Le binôme A écrit un jeu de test pour la fonction ``
-> Le binôme B écrit un jeu de test pour la fonction ``
+> __Question 2__   
+> Le binôme A écrit un jeu de test pour la fonction `mini_jeu`   
+> Le binôme B écrit un jeu de test pour la fonction `factorielle`   
